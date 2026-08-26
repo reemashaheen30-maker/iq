@@ -1,0 +1,25 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    
+}
+div{
+    border: 4px solid black;
+}
+form{
+    padding: 25px;
+    background-color: white;
+    border-radius: 15%;
+}
+label{
+    margin-top: 100;
+    font-weight: 100;
+   font-size: large;
+   text-align: center;
+   text-transform: capitalize;
+  
+}
+button{
+    text-align: center;
+    display: center;
+}

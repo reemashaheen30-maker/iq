@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div><h1>Signup</h1>
+   
+    <form>
+        
+        <label for="name">Name</label> <br>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+        <br><br>
+
+    
+        <label for="email">Email</label><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        <br><br>
+        
+       
+        <p><b>Gender:</b></p>
+        <input type="radio" id="male" name="gender" value="male" required>
+        <label for="male">Male</label> <br><br>
+
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        <br><br>
+
+        
+        <p><b>Qualification:</b></p>
+        <input type="checkbox" id="bscs" name="qualification" value="bscs">
+        <label for="bscs">BSCS</label><br>
+
+        <input type="checkbox" id="intermediate" name="qualification" value="intermediate">
+        <label for="intermediate">Intermediate</label><br>
+
+        <input type="checkbox" id="matric" name="qualification" value="matric">
+        <label for="matric">Matric</label>
+        <br><br>
+
+     
+        <label for="cnic">CNIC</label><br>
+        <input type="text" id="cnic" name="cnic" placeholder="xxxxx-xxxxxxx-x" maxlength="15" pattern="[0-9]{5}-[0-9]{7}-[0-9]{1}">
+        <br><br>
+
+        <label for="feedback">Feedback / Suggestion</label><br>
+        <textarea id="feedback" name="feedback" rows="4" cols="30" placeholder="Give your suggestion"></textarea>
+        <br><br>
+
+    
+        <button type="submit">Submit</button>
+    </form>
+</div>        
+</body>
+</html>
